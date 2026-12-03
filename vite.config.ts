@@ -13,4 +13,6 @@ export default defineConfig({
      tailwindcss(),
   ],
   
+ base :" /Todo-list-react/",
+  
 })
