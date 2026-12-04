@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/Todo-list-react/sw.js', { scope: '/Todo-list-react/' })})}
